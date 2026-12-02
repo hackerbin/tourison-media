@@ -1,0 +1,19 @@
+Tourison Reel: "Airalo vs Saily: eSIM prices compared (checked 21 Nov 2026)" — credits
+File: airalo-saily-v1-4-things.mp4 (1080x1920, 30 fps, H.264 High, silent AAC 48 kHz, 28.8 s, 13.1 MB). No music.
+Rendered 2 Dec 2026 (Asia/Dhaka) with src/render_airalo_saily_v1.py (same pipeline as render_portugal_v1.py). Fonts: Archivo Black (OFL), Schibsted Grotesk (OFL). Logo: Tourison (own asset).
+Facts: https://tourison.com/blog/airalo-vs-saily (live page re-fetched 2 Dec 2026, HTTP 200). Prices are the page's "official prices, checked 21 November 2026", in US dollars.
+All photos: the post's own Wikimedia Commons stills (api.tourison.com/media/blog/airalo-vs-saily/), adapted (uniform scale + crop to 9:16, pan/zoom, text overlaid). Author and licence as printed on the post.
+The stills remain under their original licences. This reel is an adaptation (crop, pan/zoom and text).
+
+[0.0-3.2 s] Hook — Traveller on a stone wall by the river in Lisbon, checking her phone (cover.webp)
+  Author: Jules Verne Times Two | Licence: CC BY-SA 4.0
+[3.2-8.6 s] 1 Japan — Dotonbori, Osaka (img1.webp)
+  Author: Sakai Yayoi | Licence: CC0
+[8.6-14.0 s] 2 Portugal — Tram tracks in Alfama, Lisbon (img2.webp)
+  Author: Sonse | Licence: CC BY 2.0
+[14.0-18.2 s] 3 Mexico — Zócalo, Mexico City (img3.webp)
+  Author: ProtoplasmaKid | Licence: CC BY-SA 4.0
+[18.2-23.2 s] 4 Unlimited — Dubai Marina at dusk (img4.webp)
+  Author: Norlando Pobre | Licence: CC BY 2.0
+[23.2-28.8 s] End cards: brand colour + logo, no photos. CTA: "Full comparison: link in bio · tourison.com". Credits card.
+Licences: creativecommons.org/licenses/by-sa/4.0, by/2.0 and CC0 1.0
