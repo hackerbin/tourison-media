@@ -1,0 +1,24 @@
+Tourison Reel: "Japan: best time to visit, month by month (5 things)" — credits
+File: japan-besttime-v1-5-things.mp4 (1080x1920, 30 fps, H.264 High, silent AAC 48 kHz, 30.2 s, 12.4 MB). No music.
+Rendered 3 Dec 2026 (Asia/Dhaka) with src/render_japan_besttime_v1.py (same pipeline as render_airalo_saily_v1.py). Fonts: Archivo Black (OFL), Schibsted Grotesk (OFL). Logo: Tourison (own asset).
+Facts: https://tourison.com/blog/best-time-to-visit-japan (live page fetched 3 Dec 2026, HTTP 200). Figures are the page's own: JMA 1991-2020 normals, JMA 2026 observation, JNTO / Japan Weather Association averages.
+All photos: the post's own Wikimedia Commons stills (api.tourison.com/media/blog/best-time-to-visit-japan/), adapted (uniform scale + crop to 9:16, pan/zoom, text overlaid). Author and licence re-checked via the Commons API on 3 Dec 2026.
+The stills remain under their original licences. This reel is an adaptation (crop, pan/zoom and text).
+
+[0.0-3.0 s] Hook — Osaka Castle and cherry blossom (cover.webp)
+  Luka Peternel | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Osaka-Castle-cherry-blossom-2018-Luka-Peternel.jpg
+[3.0-7.4 s] 1 Sakura — Meguro River, Tokyo (img1.webp)
+  k14 | CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0
+  https://commons.wikimedia.org/wiki/File:Sakura_at_Meguro_River,_Tokyo;_April_2012_(05).jpg
+[7.4-11.8 s] 2 Rain and [11.8-16.0 s] 3 Typhoons — Hozomon, Senso-ji, Tokyo on a rainy day (img2.webp)
+  Basile Morin | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Hozomon_with_visitors_under_their_umbrellas,_a_rainy_day_in_Tokyo,_Japan.jpg
+[16.0-20.4 s] 4 Autumn — Mount Fuji from Lake Kawaguchi (img3.webp)
+  Alpsdake | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Autumn_leaf_color_and_Mount_Fuji_from_Lake_Kawaguchi.jpg
+[20.4-24.8 s] 5 Snow — Hakuba Happo-One (img4.webp)
+  Raita Futo | CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+  https://commons.wikimedia.org/wiki/File:Hakuba_Happo-One_Snow_Resort_(51846678465).jpg
+[24.8-30.2 s] End cards: brand colour + logo, no photos. CTA: "Full month-by-month: link in bio · tourison.com". Credits card.
+Licences: creativecommons.org/licenses/by-sa/4.0, by-sa/2.0 and by/2.0
